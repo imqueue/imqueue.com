@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T21:11:43.971Z",
+  "generated": "2026-11-28T21:24:58.310Z",
   "framework": {
     "license": "GPL-3.0-only",
     "licenseNote": "GPL-3.0-only, or a commercial licence for closed-source distribution. Not AGPL: running it as a network service is not distribution, so internal services and SaaS carry no source-release obligation",
@@ -77,12 +77,12 @@
     {
       "name": "pg-cache",
       "scoped": "@imqueue/pg-cache",
-      "version": "5.1.11",
+      "version": "5.1.12",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-11-26",
+      "released": "2026-11-28",
       "firstRelease": "2020-03-18",
-      "releases": 71,
+      "releases": 72,
       "majors": [
         1,
         2,
@@ -101,12 +101,12 @@
     {
       "name": "tag-cache",
       "scoped": "@imqueue/tag-cache",
-      "version": "3.0.15",
+      "version": "3.0.16",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-11-26",
+      "released": "2026-11-28",
       "firstRelease": "2019-10-31",
-      "releases": 39,
+      "releases": 40,
       "majors": [
         1,
         2,
@@ -123,12 +123,12 @@
     {
       "name": "pg-sequelize",
       "scoped": "@imqueue/pg-sequelize",
-      "version": "4.2.12",
+      "version": "4.2.13",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-11-26",
+      "released": "2026-11-28",
       "firstRelease": "2026-08-01",
-      "releases": 13,
+      "releases": 14,
       "majors": [
         4
       ],
