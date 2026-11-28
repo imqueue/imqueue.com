@@ -23,7 +23,7 @@ It runs a supervised worker thread holding the broadcast socket and applies each
 
 Announcements are not filtered by queue name: every cluster registered with a manager listening on a given address and port receives every server announced there. Isolate unrelated services by giving them distinct broadcast addresses or ports.
 
-Wire format — each announcement is one UDP datagram containing five tab-separated fields: queue name, unique server id, `up` or `down`<!-- -->, `host:port`<!-- -->, and the liveness timeout in seconds. Datagrams with a missing field, a port outside 1-65535, or a negative timeout are ignored. An `up` announcement adds the server and refreshes its liveness deadline; a `down` announcement removes it immediately.
+Wire format — each announcement is one UDP datagram containing five tab-separated fields: queue name, unique server id, `up` or `down`<!-- -->, `host:port`<!-- -->, and the liveness timeout in seconds. Datagrams with a missing field, a port outside 1-65535, or a negative timeout are ignored. An `up` announcement adds the server and refreshes its liveness deadline; a `down` announcement reports it as leaving: a [ClusteredRedisQueue](/api/core/latest/core.clusteredredisqueue/) stops sending to it at once, but keeps reading it until it no longer answers, so what the broker already holds is not lost with it. An `up` after a `down` puts the server back in routing.
 
 ## Constructors
 

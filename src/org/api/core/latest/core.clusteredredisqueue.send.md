@@ -113,7 +113,7 @@ TypeError propagated from the selected server when it is in [IMQMode.WORKER](/ap
 
 ## Remarks
 
-This is the one operation that does not fan out — the message goes to a single server, and not to a stable one.
+Like [ClusteredRedisQueue.publish()](/api/core/latest/core.clusteredredisqueue.publish/)<!-- -->, this does not fan out — the message goes to a single server, and not to a stable one.
 
 When the cluster currently has no servers the send is held until the first server becomes ready, and rejects if none appears within 30 seconds (override with the `IMQ_SEND_INIT_TIMEOUT` environment variable, in milliseconds).
 

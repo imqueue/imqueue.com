@@ -94,7 +94,7 @@ Looks a server up, matching by `id` when both sides carry one and by host and po
 
 </td><td>
 
-Removes a server from the cluster. A no-op when the server is unknown. With `removal.lapsed`<!-- -->, only the server's announcements stopped arriving, and a cluster may keep a server that still answers on its connections — checking it itself until it stops answering or `add` reports it again.
+Removes a server from the cluster. A no-op when the server is unknown. With `removal.lapsed`<!-- -->, only the server's announcements stopped arriving, and a cluster may keep a server that still answers on its connections — checking it itself until it stops answering or `add` reports it again. With `removal.leaving`<!-- -->, the server said it is going away: a cluster keeps reading it the same way, but sends it no new messages.
 
 
 </td></tr>

@@ -58,5 +58,24 @@ _(Optional)_ True where the server's announcements stopped arriving and nothing 
 
 
 </td></tr>
+<tr><td>
+
+[leaving?](/api/core/latest/core.serverremoval.leaving/)
+
+
+</td><td>
+
+
+</td><td>
+
+boolean
+
+
+</td><td>
+
+_(Optional)_ True where the server announced that it is going away - a `down` notice - and may still be serving. A cluster stops sending new messages to it but keeps reading it, so what it already holds still reaches its consumers, and removes it once it no longer answers.
+
+
+</td></tr>
 </tbody></table>
 

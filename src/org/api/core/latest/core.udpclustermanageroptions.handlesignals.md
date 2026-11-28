@@ -23,6 +23,8 @@ true
 
 ## Remarks
 
+The signal is re-raised only when no other listener for it is left once the workers have stopped. A listener that is left owns the shutdown, and raising the signal again would hand it a second signal nobody sent — which a graceful drain, such as `@imqueue/rpc`<!-- -->'s, takes as the operator forcing an immediate exit. So a host with its own persistent handler receives each signal once, and exits when that handler decides to.
+
 The handlers are installed once per process, by the first manager created with this enabled, and on a signal they stop every UDP worker in the process — including those of managers created with this option disabled. So disabling it only means this instance does not install the handlers; it does not exempt its worker from a shutdown another instance triggers.
 
 Once installed, the handlers remain for the lifetime of the process, even after every manager has been destroyed.
