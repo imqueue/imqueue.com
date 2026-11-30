@@ -360,6 +360,25 @@ _(Optional)_ Enables/disables extended verbose logging.
 </td></tr>
 <tr><td>
 
+[watcher?](/api/core/latest/core.imqoptions.watcher/)
+
+
+</td><td>
+
+
+</td><td>
+
+boolean
+
+
+</td><td>
+
+_(Optional)_ Whether this queue takes part in keeping the prefix's watcher.
+
+
+</td></tr>
+<tr><td>
+
 [watcherCheckDelay?](/api/core/latest/core.imqoptions.watchercheckdelay/)
 
 
