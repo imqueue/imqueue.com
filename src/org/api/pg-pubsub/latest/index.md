@@ -1,5 +1,5 @@
 ---
-title: "@imqueue/pg-pubsub 3.0.9 · API reference"
+title: "@imqueue/pg-pubsub 3.0.10 · API reference"
 description: "Reliable PostgreSQL LISTEN/NOTIFY for Node.js — with an inter-process lock so a horizontally scaled service handles each notification once."
 apiCrumbs: [{"name":"API reference","url":"/api/"},{"name":"@imqueue/pg-pubsub","url":"/api/pg-pubsub/latest/"}]
 ---
@@ -401,12 +401,23 @@ With it on, an inter-process lock elects exactly ONE process to receive each cha
 </td></tr>
 <tr><td>
 
+[RETRY\_DELAY\_MAX](/api/pg-pubsub/latest/pg-pubsub.retry_delay_max/)
+
+
+</td><td>
+
+Longest delay in milliseconds between reconnect attempts, which the doubling delay grows to and then stays at while the database stays unreachable.
+
+
+</td></tr>
+<tr><td>
+
 [RETRY\_DELAY](/api/pg-pubsub/latest/pg-pubsub.retry_delay/)
 
 
 </td><td>
 
-Delay in milliseconds between reconnect attempts after the PostgreSQL connection drops.
+Delay in milliseconds before the first reconnect attempt after the PostgreSQL connection drops. Each further failed attempt doubles it, up to [RETRY\_DELAY\_MAX](/api/pg-pubsub/latest/pg-pubsub.retry_delay_max/)<!-- -->.
 
 
 </td></tr>

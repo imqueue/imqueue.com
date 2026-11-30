@@ -60,10 +60,10 @@ command-line tool and wants `npm i -g @imqueue/cli`.
 <!-- status:begin packages -->
 | Package | Version | Licence | Node | Last release |
 |---|---|---|---|---|
-| [@imqueue/core](/api/core/latest/) | 3.10.1 | GPL-3.0-only | `>=22.12.0` | 2026-11-30 |
+| [@imqueue/core](/api/core/latest/) | 3.10.2 | GPL-3.0-only | `>=22.12.0` | 2026-11-30 |
 | [@imqueue/rpc](/api/rpc/latest/) | 3.12.2 | GPL-3.0-only | `>=22.12.0` | 2026-11-28 |
-| [@imqueue/pg-pubsub](/api/pg-pubsub/latest/) | 3.0.9 | GPL-3.0-only | `>=22.12.0` | 2026-09-11 |
-| [@imqueue/pg-cache](/api/pg-cache/latest/) | 5.1.12 | GPL-3.0-only | `>=22.12.0` | 2026-11-28 |
+| [@imqueue/pg-pubsub](/api/pg-pubsub/latest/) | 3.0.10 | GPL-3.0-only | `>=22.12.0` | 2026-11-30 |
+| [@imqueue/pg-cache](/api/pg-cache/latest/) | 5.1.13 | GPL-3.0-only | `>=22.12.0` | 2026-11-30 |
 | [@imqueue/tag-cache](/api/tag-cache/latest/) | 3.0.16 | GPL-3.0-only | `>=22.12.0` | 2026-11-28 |
 | [@imqueue/pg-sequelize](/api/pg-sequelize/latest/) | 4.2.13 | GPL-3.0-only | `>=22.12.0` | 2026-11-28 |
 | [@imqueue/pg-prisma](/api/pg-prisma/latest/) | 3.3.0 | GPL-3.0-only | `>=22.12.0` | 2026-11-24 |

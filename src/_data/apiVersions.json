@@ -1,6 +1,6 @@
 {
   "core": {
-    "latest": "3.10.1",
+    "latest": "3.10.2",
     "archives": [
       "2.0.26",
       "1.15.0"
@@ -14,11 +14,11 @@
     ]
   },
   "pg-pubsub": {
-    "latest": "3.0.9",
+    "latest": "3.0.10",
     "archives": []
   },
   "pg-cache": {
-    "latest": "5.1.12",
+    "latest": "5.1.13",
     "archives": []
   },
   "tag-cache": {

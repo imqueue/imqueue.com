@@ -3,9 +3,9 @@
   "section": "api",
   "bareTitle": true,
   "apiPkg": "pg-cache",
-  "apiVersion": "5.1.12",
+  "apiVersion": "5.1.13",
   "apiVersionPath": "latest",
-  "apiReleased": "2026-11-28T21:23:37.479Z",
+  "apiReleased": "2026-11-30T20:27:33.219Z",
   "apiNav": [
     {
       "group": "Enumerations",

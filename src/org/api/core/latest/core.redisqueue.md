@@ -338,7 +338,7 @@ Initializes and starts current queue routines: opens the writer (and, in [IMQMod
 
 </td><td>
 
-Stops consuming messages by tearing down this instance's reader connection.
+Stops consuming messages: releases the reader from its blocking read, hands on what it already took, then tears down its connection.
 
 
 </td></tr>

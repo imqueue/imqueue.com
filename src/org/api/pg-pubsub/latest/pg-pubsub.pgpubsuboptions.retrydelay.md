@@ -1,6 +1,6 @@
 ---
 title: "PgPubSubOptions.retryDelay property · @imqueue/pg-pubsub"
-description: "Specifies delay in milliseconds between re-connection retries"
+description: "Delay in milliseconds before the first re-connection attempt."
 apiCrumbs: [{"name":"API reference","url":"/api/"},{"name":"@imqueue/pg-pubsub","url":"/api/pg-pubsub/latest/"},{"name":"PgPubSubOptions","url":"/api/pg-pubsub/latest/pg-pubsub.pgpubsuboptions/"},{"name":"retryDelay","url":"/api/pg-pubsub/latest/pg-pubsub.pgpubsuboptions.retrydelay/"}]
 sitemap: false
 ---
@@ -9,7 +9,7 @@ sitemap: false
 
 # PgPubSubOptions.retryDelay property
 
-Specifies delay in milliseconds between re-connection retries
+Delay in milliseconds before the first re-connection attempt. Each further failed attempt doubles it, up to `retryDelayMax`<!-- -->; a successful connection starts it over. By default is set to `100ms`<!-- -->.
 
 **Signature:**
 

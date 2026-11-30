@@ -3,9 +3,9 @@
   "section": "api",
   "bareTitle": true,
   "apiPkg": "pg-pubsub",
-  "apiVersion": "3.0.9",
+  "apiVersion": "3.0.10",
   "apiVersionPath": "latest",
-  "apiReleased": "2026-09-11T00:28:41.035Z",
+  "apiReleased": "2026-11-30T20:18:46.824Z",
   "apiNav": [
     {
       "group": "Classes",
@@ -128,6 +128,10 @@
         {
           "name": "IS_ONE_PROCESS",
           "url": "/api/pg-pubsub/latest/pg-pubsub.is_one_process/"
+        },
+        {
+          "name": "RETRY_DELAY_MAX",
+          "url": "/api/pg-pubsub/latest/pg-pubsub.retry_delay_max/"
         },
         {
           "name": "RETRY_DELAY",

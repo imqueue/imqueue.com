@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T15:27:54.356Z",
+  "generated": "2026-11-30T20:30:28.986Z",
   "framework": {
     "license": "GPL-3.0-only",
     "licenseNote": "GPL-3.0-only, or a commercial licence for closed-source distribution. Not AGPL: running it as a network service is not distribution, so internal services and SaaS carry no source-release obligation",
@@ -11,12 +11,12 @@
     {
       "name": "core",
       "scoped": "@imqueue/core",
-      "version": "3.10.1",
+      "version": "3.10.2",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
       "released": "2026-11-30",
       "firstRelease": "2018-06-15",
-      "releases": 102,
+      "releases": 103,
       "majors": [
         1,
         2,
@@ -55,12 +55,12 @@
     {
       "name": "pg-pubsub",
       "scoped": "@imqueue/pg-pubsub",
-      "version": "3.0.9",
+      "version": "3.0.10",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-09-11",
+      "released": "2026-11-30",
       "firstRelease": "2019-12-28",
-      "releases": 57,
+      "releases": 58,
       "majors": [
         1,
         2,
@@ -77,12 +77,12 @@
     {
       "name": "pg-cache",
       "scoped": "@imqueue/pg-cache",
-      "version": "5.1.12",
+      "version": "5.1.13",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-11-28",
+      "released": "2026-11-30",
       "firstRelease": "2020-03-18",
-      "releases": 72,
+      "releases": 73,
       "majors": [
         1,
         2,

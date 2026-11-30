@@ -1,6 +1,6 @@
 ---
 title: "RETRY_DELAY variable · @imqueue/pg-pubsub"
-description: "Delay in milliseconds between reconnect attempts after the PostgreSQL connection drops."
+description: "Delay in milliseconds before the first reconnect attempt after the PostgreSQL connection drops. Each further failed attempt doubles it, up to RETRY_DELAY_MAX."
 apiCrumbs: [{"name":"API reference","url":"/api/"},{"name":"@imqueue/pg-pubsub","url":"/api/pg-pubsub/latest/"},{"name":"RETRY_DELAY","url":"/api/pg-pubsub/latest/pg-pubsub.retry_delay/"}]
 ---
 
@@ -8,7 +8,7 @@ apiCrumbs: [{"name":"API reference","url":"/api/"},{"name":"@imqueue/pg-pubsub",
 
 # RETRY\_DELAY variable
 
-Delay in milliseconds between reconnect attempts after the PostgreSQL connection drops.
+Delay in milliseconds before the first reconnect attempt after the PostgreSQL connection drops. Each further failed attempt doubles it, up to [RETRY\_DELAY\_MAX](/api/pg-pubsub/latest/pg-pubsub.retry_delay_max/)<!-- -->.
 
 **Signature:**
 

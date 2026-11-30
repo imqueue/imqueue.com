@@ -1,6 +1,6 @@
 ---
 title: "RedisQueue.stop() method · @imqueue/core"
-description: "Stops consuming messages by tearing down this instance's reader connection."
+description: "Stops consuming messages: releases the reader from its blocking read, hands on what it already took, then tears down its connection."
 apiCrumbs: [{"name":"API reference","url":"/api/"},{"name":"@imqueue/core","url":"/api/core/latest/"},{"name":"RedisQueue","url":"/api/core/latest/core.redisqueue/"},{"name":"stop","url":"/api/core/latest/core.redisqueue.stop/"}]
 sitemap: false
 ---
@@ -9,7 +9,7 @@ sitemap: false
 
 # RedisQueue.stop() method
 
-Stops consuming messages by tearing down this instance's reader connection.
+Stops consuming messages: releases the reader from its blocking read, hands on what it already took, then tears down its connection.
 
 **Signature:**
 
@@ -26,5 +26,5 @@ this queue instance
 
 The queue remains usable as a producer: the shared writer, any held watcher lock, the watcher-check and maintenance intervals, the subscription connection and the process signal handlers all stay in place, and [RedisQueue.start()](/api/core/latest/core.redisqueue.start/) can resume consumption. Use [RedisQueue.destroy()](/api/core/latest/core.redisqueue.destroy/) to release resources — an instance that is only stopped stays registered in a process-wide registry and is not garbage-collected.
 
-The reader socket is dropped immediately rather than closed with a graceful `QUIT`<!-- -->, so Redis stops treating it as a consumer at once and cannot hand it a message the torn-down read loop would drop.
+The reader is first drained, as [RedisQueue.drain()](/api/core/latest/core.redisqueue.drain/) does: a message the broker already handed it is in its socket, and dropping the socket at once lost it, leaving its caller to wait out its whole timeout. Once the read loop has stopped, the socket is dropped rather than closed with a graceful `QUIT`<!-- -->. A broker that does not release the reader within `IMQ_CONNECTION_QUIT_TIMEOUT` is given up on and the socket dropped all the same, so the wait is bounded and never rejects.
 

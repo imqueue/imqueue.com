@@ -152,7 +152,26 @@ number
 
 </td><td>
 
-Specifies delay in milliseconds between re-connection retries
+Delay in milliseconds before the first re-connection attempt. Each further failed attempt doubles it, up to `retryDelayMax`<!-- -->; a successful connection starts it over. By default is set to `100ms`<!-- -->.
+
+
+</td></tr>
+<tr><td>
+
+[retryDelayMax](/api/pg-pubsub/latest/pg-pubsub.pgpubsuboptions.retrydelaymax/)
+
+
+</td><td>
+
+
+</td><td>
+
+number
+
+
+</td><td>
+
+Longest delay in milliseconds between re-connection attempts, which the doubling delay grows to and then stays at while the database stays unreachable. By default is set to `10000ms` (`10sec`<!-- -->).
 
 
 </td></tr>

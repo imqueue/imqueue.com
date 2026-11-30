@@ -20,3 +20,7 @@ connect(): Promise<void>;
 
 Promise&lt;void&gt;
 
+## Remarks
+
+Rejects when the connection cannot be made, with the error the database or the network gave. A lost or failed connection is retried in the background either way: after `retryDelay`<!-- -->, doubling on each failure up to `retryDelayMax`<!-- -->, and every failed attempt is reported through the `'error'` event, or the logger when nothing listens to it.
+

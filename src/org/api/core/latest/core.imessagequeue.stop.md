@@ -24,5 +24,5 @@ this queue instance
 
 ## Remarks
 
-Only the reader is torn down. The writer connection, the watcher lock and the watcher/maintenance timers all stay active, and [IMessageQueue.send()](/api/core/latest/core.imessagequeue.send/) and [IMessageQueue.publish()](/api/core/latest/core.imessagequeue.publish/) keep working — call [IMessageQueue.destroy()](/api/core/latest/core.imessagequeue.destroy/) to release those. Safe to call when not started, and [IMessageQueue.start()](/api/core/latest/core.imessagequeue.start/) may be called again afterwards.
+A message the reader already took from the broker is handed to the `message` listeners before it stops. Only the reader is torn down. The writer connection, the watcher lock and the watcher/maintenance timers all stay active, and [IMessageQueue.send()](/api/core/latest/core.imessagequeue.send/) and [IMessageQueue.publish()](/api/core/latest/core.imessagequeue.publish/) keep working — call [IMessageQueue.destroy()](/api/core/latest/core.imessagequeue.destroy/) to release those. Safe to call when not started, and [IMessageQueue.start()](/api/core/latest/core.imessagequeue.start/) may be called again afterwards.
 
