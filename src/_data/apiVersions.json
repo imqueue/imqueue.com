@@ -14,11 +14,11 @@
     ]
   },
   "pg-pubsub": {
-    "latest": "3.0.10",
+    "latest": "3.0.11",
     "archives": []
   },
   "pg-cache": {
-    "latest": "5.1.13",
+    "latest": "5.1.15",
     "archives": []
   },
   "tag-cache": {

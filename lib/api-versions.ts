@@ -8,8 +8,8 @@ import type { ApiVersions } from "./api-types.ts";
 export const API_VERSIONS: ApiVersions = {
   "core": { "latest": "3.10.2", "archives": ["2.0.26","1.15.0"] },
   "rpc": { "latest": "3.12.2", "archives": ["2.1.0","1.17.1"] },
-  "pg-pubsub": { "latest": "3.0.10", "archives": [] },
-  "pg-cache": { "latest": "5.1.13", "archives": [] },
+  "pg-pubsub": { "latest": "3.0.11", "archives": [] },
+  "pg-cache": { "latest": "5.1.15", "archives": [] },
   "tag-cache": { "latest": "3.0.16", "archives": [] },
   "pg-sequelize": { "latest": "4.2.13", "archives": [] },
   "pg-prisma": { "latest": "3.3.0", "archives": [] },
