@@ -141,6 +141,25 @@ _(Optional)_ Milliseconds a drain waits for in-flight requests before giving up 
 </td></tr>
 <tr><td>
 
+[echoRequest?](/api/rpc/latest/rpc.imqserviceoptions.echorequest/)
+
+
+</td><td>
+
+
+</td><td>
+
+boolean
+
+
+</td><td>
+
+_(Optional)_ Whether a reply carries back the whole request it answers.
+
+
+</td></tr>
+<tr><td>
+
 [handleSignals?](/api/rpc/latest/rpc.imqserviceoptions.handlesignals/)
 
 

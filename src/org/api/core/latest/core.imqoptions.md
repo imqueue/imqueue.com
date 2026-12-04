@@ -240,6 +240,25 @@ _(Optional)_ How long (ms) a clustered queue must have known a server before [Cl
 </td></tr>
 <tr><td>
 
+[readBatchSize?](/api/core/latest/core.imqoptions.readbatchsize/)
+
+
+</td><td>
+
+
+</td><td>
+
+number
+
+
+</td><td>
+
+_(Optional)_ The most messages the reader takes from the broker in one blocking read, when [IMQOptions.safeDelivery](/api/core/latest/core.imqoptions.safedelivery/) is off.
+
+
+</td></tr>
+<tr><td>
+
 [safeDelivery?](/api/core/latest/core.imqoptions.safedelivery/)
 
 
@@ -393,6 +412,25 @@ number
 </td><td>
 
 _(Optional)_ Interval in milliseconds of the periodic watcher check.
+
+
+</td></tr>
+<tr><td>
+
+[watcherPresence?](/api/core/latest/core.imqoptions.watcherpresence/)
+
+
+</td><td>
+
+
+</td><td>
+
+'clients' \| 'key'
+
+
+</td><td>
+
+_(Optional)_ How queues of the prefix tell that the watcher, and a worker holding a safe-delivery lease, are still alive.
 
 
 </td></tr>

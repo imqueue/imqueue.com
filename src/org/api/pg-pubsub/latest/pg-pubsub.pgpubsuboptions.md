@@ -120,6 +120,29 @@ If set to true, the package registers SIGINT/SIGTERM/SIGABRT handlers performing
 </td></tr>
 <tr><td>
 
+[lockSetup?](/api/pg-pubsub/latest/pg-pubsub.pgpubsuboptions.locksetup/)
+
+
+</td><td>
+
+
+</td><td>
+
+'recreate' \| 'ensure'
+
+
+</td><td>
+
+_(Optional)_ How a lock sets up its table, functions and trigger on start.
+
+- `'recreate'`<!-- -->, the default: as before, the trigger is dropped and created again on every start. Two processes starting at the same moment can deadlock on it (`40P01`<!-- -->) and retry. - `'ensure'`<!-- -->: one transaction that first takes an advisory lock on the lock table's name, then creates only what is missing (a function only when its body differs). Processes starting together wait for each other instead of deadlocking, and once everything exists a start runs no DDL at all.
+
+A process on `'recreate'` beside one on `'ensure'` can still deadlock while both are starting; two on `'ensure'` cannot.
+
+
+</td></tr>
+<tr><td>
+
 [pgClient?](/api/pg-pubsub/latest/pg-pubsub.pgpubsuboptions.pgclient/)
 
 

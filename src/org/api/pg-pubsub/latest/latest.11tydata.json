@@ -3,9 +3,9 @@
   "section": "api",
   "bareTitle": true,
   "apiPkg": "pg-pubsub",
-  "apiVersion": "3.0.11",
+  "apiVersion": "3.0.12",
   "apiVersionPath": "latest",
-  "apiReleased": "2026-12-01T11:03:10.780Z",
+  "apiReleased": "2026-12-04T16:36:10.797Z",
   "apiNav": [
     {
       "group": "Classes",

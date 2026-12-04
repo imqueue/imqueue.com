@@ -3,9 +3,9 @@
   "section": "api",
   "bareTitle": true,
   "apiPkg": "rpc",
-  "apiVersion": "3.12.2",
+  "apiVersion": "3.14.1",
   "apiVersionPath": "latest",
-  "apiReleased": "2026-11-28T20:51:23.626Z",
+  "apiReleased": "2026-12-04T17:05:02.565Z",
   "apiNav": [
     {
       "group": "Classes",
@@ -129,6 +129,10 @@
           "url": "/api/rpc/latest/rpc.runwithrequest/"
         },
         {
+          "name": "scopedCallTimeout()",
+          "url": "/api/rpc/latest/rpc.scopedcalltimeout/"
+        },
+        {
           "name": "send(request, response, service)",
           "url": "/api/rpc/latest/rpc.send/"
         },
@@ -139,6 +143,10 @@
         {
           "name": "wireCopy(value)",
           "url": "/api/rpc/latest/rpc.wirecopy/"
+        },
+        {
+          "name": "withCallTimeout(ms, fn)",
+          "url": "/api/rpc/latest/rpc.withcalltimeout/"
         }
       ]
     },

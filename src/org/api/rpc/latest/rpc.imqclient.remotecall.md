@@ -65,7 +65,7 @@ the service's response payload, cast to `T`
 
 [IMQClient.start()](/api/rpc/latest/rpc.imqclient.start/) must have completed first. Otherwise the request is sent but no reply router is installed, so the returned promise never settles.
 
-Rejections are plain [IMQRPCError](/api/rpc/latest/rpc.imqrpcerror/) objects, not `Error` instances — `err instanceof Error` is false, and `err.stack` describes the remote process. The code is `IMQ_RPC_CALL_ERROR` for a service-side failure and `IMQ_RPC_CALL_TIMEOUT` once [IMQClientOptions.callTimeout](/api/rpc/latest/rpc.imqclientoptions.calltimeout/) elapses (plus any requested delay). With `callTimeout` unset — the default — a hung service leaves the promise pending indefinitely.
+Rejections are plain [IMQRPCError](/api/rpc/latest/rpc.imqrpcerror/) objects, not `Error` instances — `err instanceof Error` is false, and `err.stack` describes the remote process. The code is `IMQ_RPC_CALL_ERROR` for a service-side failure and `IMQ_RPC_CALL_TIMEOUT` once [IMQClientOptions.callTimeout](/api/rpc/latest/rpc.imqclientoptions.calltimeout/) elapses (plus any requested delay), or the limit of the innermost [withCallTimeout()](/api/rpc/latest/rpc.withcalltimeout/) scope the call is made in. With `callTimeout` unset — the default — a hung service leaves the promise pending indefinitely.
 
 `beforeCall` and `afterCall` hook failures are logged as warnings and otherwise ignored.
 

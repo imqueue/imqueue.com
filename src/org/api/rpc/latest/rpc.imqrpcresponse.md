@@ -93,7 +93,7 @@ The value the service method returned, as JSON.
 
 </td><td>
 
-The originating request, echoed back in full — method, arguments and metadata included.
+The originating request, echoed back in full — method, arguments and metadata included — or only its `from` and `method` when the service sets [IMQServiceOptions.echoRequest](/api/rpc/latest/rpc.imqserviceoptions.echorequest/) to `false`<!-- -->.
 
 
 </td></tr>

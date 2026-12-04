@@ -3,9 +3,9 @@
   "section": "api",
   "bareTitle": true,
   "apiPkg": "core",
-  "apiVersion": "3.10.2",
+  "apiVersion": "3.12.0",
   "apiVersionPath": "latest",
-  "apiReleased": "2026-11-30T19:53:41.249Z",
+  "apiReleased": "2026-12-04T16:25:20.057Z",
   "apiNav": [
     {
       "group": "Classes",

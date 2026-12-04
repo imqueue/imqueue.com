@@ -178,5 +178,24 @@ Whether announced servers are expired when they stop broadcasting.
 
 
 </td></tr>
+<tr><td>
+
+[workerExecArgv?](/api/core/latest/core.udpclustermanageroptions.workerexecargv/)
+
+
+</td><td>
+
+
+</td><td>
+
+string\[\]
+
+
+</td><td>
+
+_(Optional)_ Node.js command-line options for the worker thread, as the `execArgv` option of `new Worker()`<!-- -->.
+
+
+</td></tr>
 </tbody></table>
 

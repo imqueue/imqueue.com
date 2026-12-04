@@ -15,7 +15,7 @@ Two configurations that are equal by value share a fingerprint, so pooling still
 **Signature:**
 
 ```typescript
-export declare function tlsFingerprint(tls: boolean | TlsOptions): string;
+export declare function tlsFingerprint(tls: boolean | string | TlsOptions): string;
 ```
 
 ## Parameters
@@ -43,12 +43,12 @@ tls
 
 </td><td>
 
-boolean \| TlsOptions
+boolean \| string \| TlsOptions
 
 
 </td><td>
 
-the TLS configuration, as accepted by 
+the TLS configuration, as accepted by , or as read off a client's own options, where ioredis 6 also allows the name of a TLS profile
 
 
 </td></tr>

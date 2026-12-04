@@ -13,7 +13,7 @@ The options actually handed to the UDP worker thread: everything except the logg
 **Signature:**
 
 ```typescript
-export type UDPWorkerOptions = Omit<UDPClusterManagerOptions, 'logger' | 'handleSignals'>;
+export type UDPWorkerOptions = Omit<UDPClusterManagerOptions, 'logger' | 'handleSignals' | 'workerExecArgv'>;
 ```
 **References:** [UDPClusterManagerOptions](/api/core/latest/core.udpclustermanageroptions/)
 

@@ -1,6 +1,6 @@
 ---
 title: "IMQRPCResponse.request property · @imqueue/rpc"
-description: "The originating request, echoed back in full — method, arguments and metadata included."
+description: "The originating request, echoed back in full — method, arguments and metadata included — or only its from and method when the service sets…"
 apiCrumbs: [{"name":"API reference","url":"/api/"},{"name":"@imqueue/rpc","url":"/api/rpc/latest/"},{"name":"IMQRPCResponse","url":"/api/rpc/latest/rpc.imqrpcresponse/"},{"name":"request","url":"/api/rpc/latest/rpc.imqrpcresponse.request/"}]
 sitemap: false
 ---
@@ -9,7 +9,7 @@ sitemap: false
 
 # IMQRPCResponse.request property
 
-The originating request, echoed back in full — method, arguments and metadata included.
+The originating request, echoed back in full — method, arguments and metadata included — or only its `from` and `method` when the service sets [IMQServiceOptions.echoRequest](/api/rpc/latest/rpc.imqserviceoptions.echorequest/) to `false`<!-- -->.
 
 **Signature:**
 
@@ -19,5 +19,5 @@ request: IMQRPCRequest;
 
 ## Remarks
 
-Always present: the client reads `request.method` when it cannot match the response to a pending call, in order to re-emit it as an event. Note that this round-trips every argument value back to the caller.
+Always present: the client reads `request.method` when it cannot match the response to a pending call, in order to re-emit it as an event. Echoed in full, it round-trips every argument value back to the caller.
 

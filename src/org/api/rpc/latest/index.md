@@ -1,5 +1,5 @@
 ---
-title: "@imqueue/rpc 3.12.2 · API reference"
+title: "@imqueue/rpc 3.14.1 · API reference"
 description: "Type-safe RPC over a message queue — services, clients and the decorators that describe them, built on @imqueue/core."
 apiCrumbs: [{"name":"API reference","url":"/api/"},{"name":"@imqueue/rpc","url":"/api/rpc/latest/"}]
 ---
@@ -396,6 +396,17 @@ The binding is scoped to the function: it is established for the duration of the
 </td></tr>
 <tr><td>
 
+[scopedCallTimeout()](/api/rpc/latest/rpc.scopedcalltimeout/)
+
+
+</td><td>
+
+The call time limit of the innermost [withCallTimeout()](/api/rpc/latest/rpc.withcalltimeout/) scope, or `undefined` outside any scope
+
+
+</td></tr>
+<tr><td>
+
 [send(request, response, service)](/api/rpc/latest/rpc.send/)
 
 
@@ -424,6 +435,17 @@ Stops reaching a service in process. Its clients go back to the queue.
 </td><td>
 
 Copies a value the way the queue does: through JSON and back.
+
+
+</td></tr>
+<tr><td>
+
+[withCallTimeout(ms, fn)](/api/rpc/latest/rpc.withcalltimeout/)
+
+
+</td><td>
+
+Runs `fn` with a time limit of its own for every client call made inside it, in place of the client's [IMQClientOptions.callTimeout](/api/rpc/latest/rpc.imqclientoptions.calltimeout/)<!-- -->.
 
 
 </td></tr>

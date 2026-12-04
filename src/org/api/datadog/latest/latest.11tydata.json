@@ -3,9 +3,9 @@
   "section": "api",
   "bareTitle": true,
   "apiPkg": "datadog",
-  "apiVersion": "3.2.10",
+  "apiVersion": "3.2.11",
   "apiVersionPath": "latest",
-  "apiReleased": "2026-11-28T21:10:18.744Z",
+  "apiReleased": "2026-12-04T17:17:46.091Z",
   "apiNav": [
     {
       "group": "Classes",

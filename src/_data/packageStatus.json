@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T05:13:37.517Z",
+  "generated": "2026-12-04T17:27:27.111Z",
   "framework": {
     "license": "GPL-3.0-only",
     "licenseNote": "GPL-3.0-only, or a commercial licence for closed-source distribution. Not AGPL: running it as a network service is not distribution, so internal services and SaaS carry no source-release obligation",
@@ -11,12 +11,12 @@
     {
       "name": "core",
       "scoped": "@imqueue/core",
-      "version": "3.10.2",
+      "version": "3.12.0",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-11-30",
+      "released": "2026-12-04",
       "firstRelease": "2018-06-15",
-      "releases": 103,
+      "releases": 104,
       "majors": [
         1,
         2,
@@ -33,12 +33,12 @@
     {
       "name": "rpc",
       "scoped": "@imqueue/rpc",
-      "version": "3.12.2",
+      "version": "3.14.1",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-11-28",
+      "released": "2026-12-04",
       "firstRelease": "2018-06-15",
-      "releases": 131,
+      "releases": 133,
       "majors": [
         1,
         2,
@@ -55,12 +55,12 @@
     {
       "name": "pg-pubsub",
       "scoped": "@imqueue/pg-pubsub",
-      "version": "3.0.11",
+      "version": "3.0.12",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-12-01",
+      "released": "2026-12-04",
       "firstRelease": "2019-12-28",
-      "releases": 59,
+      "releases": 60,
       "majors": [
         1,
         2,
@@ -77,12 +77,12 @@
     {
       "name": "pg-cache",
       "scoped": "@imqueue/pg-cache",
-      "version": "5.1.15",
+      "version": "5.1.16",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-12-01",
+      "released": "2026-12-04",
       "firstRelease": "2020-03-18",
-      "releases": 74,
+      "releases": 75,
       "majors": [
         1,
         2,
@@ -101,12 +101,12 @@
     {
       "name": "tag-cache",
       "scoped": "@imqueue/tag-cache",
-      "version": "3.0.16",
+      "version": "3.0.17",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-11-28",
+      "released": "2026-12-04",
       "firstRelease": "2019-10-31",
-      "releases": 40,
+      "releases": 41,
       "majors": [
         1,
         2,
@@ -123,12 +123,12 @@
     {
       "name": "pg-sequelize",
       "scoped": "@imqueue/pg-sequelize",
-      "version": "4.2.13",
+      "version": "4.2.14",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-11-28",
+      "released": "2026-12-04",
       "firstRelease": "2026-08-01",
-      "releases": 14,
+      "releases": 15,
       "majors": [
         4
       ],
@@ -187,12 +187,12 @@
     {
       "name": "opentelemetry",
       "scoped": "@imqueue/opentelemetry",
-      "version": "4.1.3",
+      "version": "4.2.0",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-09-11",
+      "released": "2026-12-04",
       "firstRelease": "2026-08-01",
-      "releases": 5,
+      "releases": 6,
       "majors": [
         4
       ],
@@ -207,12 +207,12 @@
     {
       "name": "datadog",
       "scoped": "@imqueue/datadog",
-      "version": "3.2.10",
+      "version": "3.2.11",
       "license": "GPL-3.0-only",
       "node": null,
-      "released": "2026-11-28",
+      "released": "2026-12-04",
       "firstRelease": "2026-08-01",
-      "releases": 11,
+      "releases": 12,
       "majors": [
         3
       ],
@@ -335,12 +335,12 @@
     {
       "name": "job",
       "scoped": "@imqueue/job",
-      "version": "3.3.7",
+      "version": "3.3.8",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-11-28",
+      "released": "2026-12-04",
       "firstRelease": "2020-11-20",
-      "releases": 30,
+      "releases": 31,
       "majors": [
         1,
         2,
@@ -357,12 +357,12 @@
     {
       "name": "cli",
       "scoped": "@imqueue/cli",
-      "version": "5.2.13",
+      "version": "5.2.14",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-11-28",
+      "released": "2026-12-04",
       "firstRelease": "2018-06-15",
-      "releases": 106,
+      "releases": 107,
       "majors": [
         1,
         2,

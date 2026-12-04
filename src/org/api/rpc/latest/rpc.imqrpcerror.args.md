@@ -19,5 +19,7 @@ args: string;
 
 ## Remarks
 
+Absent from an error reply when the service sets `echoRequest: false`<!-- -->; the service's own log still has it.
+
 This embeds every argument value in the error, which is also written to the service log, so treat it as potentially sensitive. Serialization of this field is not guarded: constructing an error throws if `args` is not JSON-serializable, unlike [IMQRPCError.original](/api/rpc/latest/rpc.imqrpcerror.original/)<!-- -->.
 
