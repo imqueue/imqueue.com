@@ -51,8 +51,15 @@ const LISTEN_NOTIFY = [
   'postgres listen notify tutorial', 'postgres listen notify vs kafka',
   'postgres listen notify vs redis', 'postgres listen/notify does not scale',
   'postgres-style notify/listen', 'postgres. listen. notify queue',
-  'postgresql notify example', 'node postgres listen notify', 'what is postgres listen notify',
+  'node postgres listen notify', 'what is postgres listen notify',
 ];
+
+// Re-judged 2026-12-04, with /blog/postgres-missed-notifications-catch-up/ read in full: it is the
+// page with the worked pg_notify example — the row and its notification in one statement, why
+// pg_notify belongs inside the writer's transaction rather than in pubSub.notify(), and the
+// listener that consumes it. The duplicate-listeners page shows NOTIFY only in passing, so an
+// "example" query is better answered here. Every other LISTEN_NOTIFY query keeps its target.
+const LISTEN_NOTIFY_EXAMPLE = ['postgresql notify example'];
 
 // The Postgres-as-a-queue question: /blog/bullmq-alternatives/ covers pg-boss on SKIP LOCKED, and
 // pg-boss vs Graphile Worker, which is exactly what these ask.
@@ -173,6 +180,7 @@ export const positive: readonly PositiveJudgement[] = [
   ['/blog/redis-message-bus-patterns/', 'redis message bus', REDIS_BUS],
   ['/blog/rpc-over-redis-nodejs/', 'rpc over redis', RPC_OVER_REDIS],
   ['/blog/postgres-notify-duplicate-listeners/', 'listen notify', LISTEN_NOTIFY],
+  ['/blog/postgres-missed-notifications-catch-up/', 'listen notify', LISTEN_NOTIFY_EXAMPLE],
   ['/blog/bullmq-alternatives/', 'postgres as a queue', POSTGRES_QUEUE],
   ['/blog/load-balancing-microservices-without-a-load-balancer/', 'load balancing', LOAD_BALANCING],
 ];

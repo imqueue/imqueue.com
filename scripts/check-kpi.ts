@@ -77,7 +77,12 @@ const FLOOR = {
   // "build an api gateway in node" beside the tutorial's GraphQL and REST chapters. The ranker splits
   // those queries between the three, so the api-gateway group's P@1 halves whichever page is the
   // target; measured 50.1 on labels 976f4c43a863, every other group unchanged.
-  p1Macro: 50.0, // measured 52.6, then 50.1
+  // 50.0 until 2026-12-04, when /blog/postgres-missed-notifications-catch-up/ became a second page on
+  // LISTEN/NOTIFY. It now ranks #1 for "postgres listen/notify does not scale", whose right answer
+  // (/blog/postgres-notify-duplicate-listeners/, the scaling page) ranks #2; the label stays. The
+  // "postgresql notify example" query was re-judged to the new page. Measured 49.9 on labels
+  // d330b2e56e81, one query lost and every other group unchanged.
+  p1Macro: 49.5, // measured 52.6, then 50.1, then 49.9
   p1Micro: 59.5, // measured 61.6
   recall6Micro: 88.5, // measured 90.4
   intentRecall6: 100.0, // measured 100.0 — the agent set has no slack to give

@@ -1,7 +1,7 @@
 {
  "about": "The gold set: one expected #1 per query, chosen by reading the page that answers it.",
  "how": "Every target was judged from the real built page content — which page or anchored section actually answers the search string best. Ranker behaviour was not an input, and a metric that would saturate is a reason to add a metric, never a reason to write an untrue label.",
- "fingerprint": "976f4c43a863",
+ "fingerprint": "d330b2e56e81",
  "counts": {
   "total": 1231,
   "natural": 837,
@@ -1058,7 +1058,7 @@
   {"query":"postgres-style notify/listen","target":"/blog/postgres-notify-duplicate-listeners/","also":[],"topic":"listen notify","src":"natural"},
   {"query":"postgres. listen. notify queue","target":"/blog/postgres-notify-duplicate-listeners/","also":[],"topic":"listen notify","src":"natural"},
   {"query":"postgresql job queue","target":"/blog/bullmq-alternatives/","also":[],"topic":"postgres as a queue","src":"natural"},
-  {"query":"postgresql notify example","target":"/blog/postgres-notify-duplicate-listeners/","also":[],"topic":"listen notify","src":"natural"},
+  {"query":"postgresql notify example","target":"/blog/postgres-missed-notifications-catch-up/","also":[],"topic":"listen notify","src":"natural"},
   {"query":"pub sub at least once delivery","target":"/blog/guaranteed-message-delivery-cost/","also":[],"topic":"delivery guarantees","src":"natural"},
   {"query":"purpose of api versioning in microservices","target":"/blog/versioning-microservices-without-breaking-callers/","also":[],"topic":"versioning","src":"natural"},
   {"query":"queue at least once delivery","target":"/blog/guaranteed-message-delivery-cost/","also":[],"topic":"delivery guarantees","src":"natural"},
