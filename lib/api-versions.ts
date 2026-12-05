@@ -6,7 +6,7 @@
 import type { ApiVersions } from "./api-types.ts";
 
 export const API_VERSIONS: ApiVersions = {
-  "core": { "latest": "3.12.0", "archives": ["2.0.26","1.15.0"] },
+  "core": { "latest": "3.12.1", "archives": ["2.0.26","1.15.0"] },
   "rpc": { "latest": "3.14.1", "archives": ["2.1.0","1.17.1"] },
   "pg-pubsub": { "latest": "3.0.12", "archives": [] },
   "pg-cache": { "latest": "5.1.16", "archives": [] },
