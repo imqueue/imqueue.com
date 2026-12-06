@@ -64,7 +64,7 @@ command-line tool and wants `npm i -g @imqueue/cli`.
 | [@imqueue/rpc](/api/rpc/latest/) | 3.14.1 | GPL-3.0-only | `>=22.12.0` | 2026-12-04 |
 | [@imqueue/pg-pubsub](/api/pg-pubsub/latest/) | 3.0.12 | GPL-3.0-only | `>=22.12.0` | 2026-12-04 |
 | [@imqueue/pg-cache](/api/pg-cache/latest/) | 5.1.16 | GPL-3.0-only | `>=22.12.0` | 2026-12-04 |
-| [@imqueue/tag-cache](/api/tag-cache/latest/) | 3.0.17 | GPL-3.0-only | `>=22.12.0` | 2026-12-04 |
+| [@imqueue/tag-cache](/api/tag-cache/latest/) | 3.0.18 | GPL-3.0-only | `>=22.12.0` | 2026-12-05 |
 | [@imqueue/pg-sequelize](/api/pg-sequelize/latest/) | 4.2.14 | GPL-3.0-only | `>=22.12.0` | 2026-12-04 |
 | [@imqueue/pg-prisma](/api/pg-prisma/latest/) | 3.3.0 | GPL-3.0-only | `>=22.12.0` | 2026-11-24 |
 | [@imqueue/async-logger](/api/async-logger/latest/) | 3.2.2 | GPL-3.0-only | `>=22.12.0` | 2026-09-10 |
