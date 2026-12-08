@@ -71,9 +71,18 @@
    it also drops the cell's min-content width to a single character, so a narrow
    viewport squeezed the generated reference's MODIFIERS column until `readonly`
    split into "readonl" / "y". Reverting to `normal` makes the longest word the
-   floor again, and the table's own overflow-x handles anything wider. */
+   floor again, and the table's own overflow-x handles anything wider.
+   `> code` is the Markdown case: a table written in a post puts the code straight in
+   the cell, which the descendant selector alone never matched, so `handled` split
+   into "handle" / "d". */
+.prose th > code, .prose td > code,
 .prose th :not(pre) > code, .prose td :not(pre) > code { overflow-wrap: normal; }
 .prose th { font-family: var(--font-mono); font-size: 13.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+/* A table of measured figures: `{.figures}` on the line after a Markdown table.
+   A value such as "51–52 / 53–54" may break after its en dash, which splits one
+   number across two lines; here only the label column wraps, and a table wider
+   than the column scrolls inside its own box like any other. */
+.prose table.figures td:not(:first-child), .prose table.figures th:not(:first-child) { white-space: nowrap; }
 
 /* Phone-friendly tables, for a page with `stackTables: true` (/status/). Each row
    becomes a card and each cell prints its column's name from `data-label`, which
