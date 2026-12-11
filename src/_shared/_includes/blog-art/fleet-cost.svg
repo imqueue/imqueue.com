@@ -1,0 +1,21 @@
+<svg class="post-illu" viewBox="0 0 480 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <text x="16" y="30" text-anchor="start" font-family="'JetBrains Mono',monospace" font-size="13" fill="var(--muted)" stroke="none">30 idle processes, 2,062 connections</text>
+    <text x="16" y="50" text-anchor="start" font-family="'JetBrains Mono',monospace" font-size="11" fill="var(--muted)" stroke="none">Redis sends, per minute, while nothing happens</text>
+
+    <text x="16" y="96" text-anchor="start" font-family="'JetBrains Mono',monospace" font-size="12" fill="var(--muted)" stroke="none">default</text>
+    <rect x="150" y="82" width="300" height="20" rx="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+    <text x="300" y="96" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="11" fill="var(--accent)" stroke="none">283 MB · 373 client lists</text>
+
+    <text x="16" y="146" text-anchor="start" font-family="'JetBrains Mono',monospace" font-size="12" fill="var(--muted)" stroke="none">presence 'key'</text>
+    <rect x="150" y="132" width="10" height="20" rx="3" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+    <text x="170" y="146" text-anchor="start" font-family="'JetBrains Mono',monospace" font-size="11" fill="var(--accent)" stroke="none">9.1 MB · 13 client lists</text>
+
+    <text x="16" y="196" text-anchor="start" font-family="'JetBrains Mono',monospace" font-size="12" fill="var(--muted)" stroke="none">watcher: false</text>
+    <line x1="150" y1="182" x2="150" y2="202" stroke="var(--muted)" stroke-width="2"/>
+    <text x="162" y="196" text-anchor="start" font-family="'JetBrains Mono',monospace" font-size="11" fill="var(--accent)" stroke="none">0 MB · 0 client lists</text>
+
+    <line x1="150" y1="226" x2="450" y2="226" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="450" y="246" text-anchor="end" font-family="'JetBrains Mono',monospace" font-size="11" fill="var(--muted)" stroke="none">grows with processes × connections</text>
+  </g>
+</svg>
