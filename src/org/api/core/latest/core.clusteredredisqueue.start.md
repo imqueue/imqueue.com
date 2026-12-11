@@ -22,9 +22,15 @@ Promise&lt;[ClusteredRedisQueue](/api/core/latest/core.clusteredredisqueue/)<!--
 
 this queue instance
 
+## Exceptions
+
+the first server's error, when no server could be started
+
 ## Remarks
 
-A failure on any one server rejects this call while the others continue starting, and the cluster stays in the started state — so servers that join afterwards are still started automatically.
+A server that fails to start does not fail this call while another started: it stays a member, is routed nothing while its connection is not ready, and is started again with backoff until it starts, leaves the cluster, or the cluster is stopped or destroyed. A broker can be announced before it can be reached — scaled out onto a node whose network is not up yet — and a process starting at that moment must come up on the brokers it can reach rather than fail on the one it cannot.
+
+Only when no server started does this reject, with those servers still retried. The cluster stays in the started state either way, so servers that join afterwards are still started automatically.
 
 Always emits one informational log line, regardless of [IMQOptions.verbose](/api/core/latest/core.imqoptions.verbose/)<!-- -->.
 

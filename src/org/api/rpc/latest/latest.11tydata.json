@@ -3,9 +3,9 @@
   "section": "api",
   "bareTitle": true,
   "apiPkg": "rpc",
-  "apiVersion": "3.14.1",
+  "apiVersion": "3.14.2",
   "apiVersionPath": "latest",
-  "apiReleased": "2026-12-04T17:05:02.565Z",
+  "apiReleased": "2026-12-11T22:09:05.080Z",
   "apiNav": [
     {
       "group": "Classes",

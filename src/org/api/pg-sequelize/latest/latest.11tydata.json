@@ -3,9 +3,9 @@
   "section": "api",
   "bareTitle": true,
   "apiPkg": "pg-sequelize",
-  "apiVersion": "4.2.14",
+  "apiVersion": "4.2.15",
   "apiVersionPath": "latest",
-  "apiReleased": "2026-12-04T17:19:25.475Z",
+  "apiReleased": "2026-12-11T22:17:07.733Z",
   "apiNav": [
     {
       "group": "Classes",

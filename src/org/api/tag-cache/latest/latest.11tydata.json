@@ -3,9 +3,9 @@
   "section": "api",
   "bareTitle": true,
   "apiPkg": "tag-cache",
-  "apiVersion": "3.0.18",
+  "apiVersion": "3.0.19",
   "apiVersionPath": "latest",
-  "apiReleased": "2026-12-05T16:11:02.363Z",
+  "apiReleased": "2026-12-11T22:23:25.002Z",
   "apiNav": [
     {
       "group": "Classes",
