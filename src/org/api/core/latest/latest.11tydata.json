@@ -3,9 +3,9 @@
   "section": "api",
   "bareTitle": true,
   "apiPkg": "core",
-  "apiVersion": "3.12.2",
+  "apiVersion": "3.13.0",
   "apiVersionPath": "latest",
-  "apiReleased": "2026-12-11T22:05:50.029Z",
+  "apiReleased": "2026-12-12T19:10:14.306Z",
   "apiNav": [
     {
       "group": "Classes",
@@ -186,6 +186,10 @@
         {
           "name": "IMQ_SHUTDOWN_TIMEOUT",
           "url": "/api/core/latest/core.imq_shutdown_timeout/"
+        },
+        {
+          "name": "IMQ_WRITE_FLUSH_TIMEOUT",
+          "url": "/api/core/latest/core.imq_write_flush_timeout/"
         }
       ]
     },

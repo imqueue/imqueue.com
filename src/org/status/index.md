@@ -60,7 +60,7 @@ command-line tool and wants `npm i -g @imqueue/cli`.
 <!-- status:begin packages -->
 | Package | Version | Licence | Node | Last release |
 |---|---|---|---|---|
-| [@imqueue/core](/api/core/latest/) | 3.12.2 | GPL-3.0-only | `>=22.12.0` | 2026-12-11 |
+| [@imqueue/core](/api/core/latest/) | 3.13.0 | GPL-3.0-only | `>=22.12.0` | 2026-12-12 |
 | [@imqueue/rpc](/api/rpc/latest/) | 3.14.2 | GPL-3.0-only | `>=22.12.0` | 2026-12-11 |
 | [@imqueue/pg-pubsub](/api/pg-pubsub/latest/) | 3.0.12 | GPL-3.0-only | `>=22.12.0` | 2026-12-04 |
 | [@imqueue/pg-cache](/api/pg-cache/latest/) | 5.1.17 | GPL-3.0-only | `>=22.12.0` | 2026-12-11 |

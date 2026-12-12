@@ -1,5 +1,5 @@
 ---
-title: "@imqueue/core 3.12.2 · API reference"
+title: "@imqueue/core 3.13.0 · API reference"
 description: "Redis-backed message queue engine for the @imqueue framework — the transport shared by @imqueue/rpc and the job packages."
 apiCrumbs: [{"name":"API reference","url":"/api/"},{"name":"@imqueue/core","url":"/api/core/latest/"}]
 ---
@@ -574,6 +574,17 @@ Whether execution-time profiling is on by default, from the `IMQ_LOG_TIME` envir
 </td><td>
 
 Time in milliseconds allowed for releasing watcher locks when a shutdown signal is received, before the process is force-exited. Defaults to 1000; override with the `IMQ_SHUTDOWN_TIMEOUT` environment variable.
+
+
+</td></tr>
+<tr><td>
+
+[IMQ\_WRITE\_FLUSH\_TIMEOUT](/api/core/latest/core.imq_write_flush_timeout/)
+
+
+</td><td>
+
+Longest wait (ms) for the broker to answer the writes a queue has sent, before [RedisQueue.destroy()](/api/core/latest/core.redisqueue.destroy/) closes the writer.
 
 
 </td></tr>

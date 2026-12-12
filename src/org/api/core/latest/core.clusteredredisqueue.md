@@ -228,6 +228,20 @@ Returns the event names reported by a single representative emitter.
 </td></tr>
 <tr><td>
 
+[flush(timeoutMs)](/api/core/latest/core.clusteredredisqueue.flush/)
+
+
+</td><td>
+
+
+</td><td>
+
+Waits until every server's broker has answered the writes sent to it.
+
+
+</td></tr>
+<tr><td>
+
 [getMaxListeners()](/api/core/latest/core.clusteredredisqueue.getmaxlisteners/)
 
 

@@ -224,8 +224,6 @@ Deletes this queue's message list and its delayed-message set from redis.
 
 </td><td>
 
-Gracefully destroys this queue handle. Does not remove queue data from redis unless clearData is explicitly set to true, so that destroying one handle (e.g., on scale-down) never wipes messages still pending for other producers/consumers.
-
 
 </td></tr>
 <tr><td>
@@ -239,6 +237,20 @@ Gracefully destroys this queue handle. Does not remove queue data from redis unl
 </td><td>
 
 Stops reading and hands on every message the reader already took from the broker, before a teardown that would drop the reader at once.
+
+
+</td></tr>
+<tr><td>
+
+[flush(timeoutMs)](/api/core/latest/core.redisqueue.flush/)
+
+
+</td><td>
+
+
+</td><td>
+
+Waits until the broker has answered every write sent on this queue's writer — this queue's and any other's sharing it in this process.
 
 
 </td></tr>

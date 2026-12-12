@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T22:26:36.336Z",
+  "generated": "2026-12-12T19:40:05.997Z",
   "framework": {
     "license": "GPL-3.0-only",
     "licenseNote": "GPL-3.0-only, or a commercial licence for closed-source distribution. Not AGPL: running it as a network service is not distribution, so internal services and SaaS carry no source-release obligation",
@@ -11,12 +11,12 @@
     {
       "name": "core",
       "scoped": "@imqueue/core",
-      "version": "3.12.2",
+      "version": "3.13.0",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-12-11",
+      "released": "2026-12-12",
       "firstRelease": "2018-06-15",
-      "releases": 106,
+      "releases": 107,
       "majors": [
         1,
         2,
