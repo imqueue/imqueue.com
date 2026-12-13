@@ -3,9 +3,9 @@
   "section": "api",
   "bareTitle": true,
   "apiPkg": "job",
-  "apiVersion": "3.3.9",
+  "apiVersion": "3.3.10",
   "apiVersionPath": "latest",
-  "apiReleased": "2026-12-11T22:07:25.267Z",
+  "apiReleased": "2026-12-13T21:01:54.097Z",
   "apiNav": [
     {
       "group": "Classes",

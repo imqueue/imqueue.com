@@ -7,7 +7,7 @@
     ]
   },
   "rpc": {
-    "latest": "3.14.2",
+    "latest": "3.14.3",
     "archives": [
       "2.1.0",
       "1.17.1"
@@ -18,15 +18,15 @@
     "archives": []
   },
   "pg-cache": {
-    "latest": "5.1.17",
+    "latest": "5.1.18",
     "archives": []
   },
   "tag-cache": {
-    "latest": "3.0.19",
+    "latest": "3.0.20",
     "archives": []
   },
   "pg-sequelize": {
-    "latest": "4.2.15",
+    "latest": "4.2.16",
     "archives": []
   },
   "pg-prisma": {
@@ -42,7 +42,7 @@
     "archives": []
   },
   "datadog": {
-    "latest": "3.2.12",
+    "latest": "3.2.13",
     "archives": []
   },
   "graphql-dependency": {
@@ -66,7 +66,7 @@
     "archives": []
   },
   "job": {
-    "latest": "3.3.9",
+    "latest": "3.3.10",
     "archives": []
   }
 }

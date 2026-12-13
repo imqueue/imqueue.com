@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T19:05:54.030Z",
+  "generated": "2026-12-13T21:20:05.198Z",
   "framework": {
     "license": "GPL-3.0-only",
     "licenseNote": "GPL-3.0-only, or a commercial licence for closed-source distribution. Not AGPL: running it as a network service is not distribution, so internal services and SaaS carry no source-release obligation",
@@ -33,12 +33,12 @@
     {
       "name": "rpc",
       "scoped": "@imqueue/rpc",
-      "version": "3.14.2",
+      "version": "3.14.3",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-12-11",
+      "released": "2026-12-13",
       "firstRelease": "2018-06-15",
-      "releases": 134,
+      "releases": 135,
       "majors": [
         1,
         2,
@@ -77,12 +77,12 @@
     {
       "name": "pg-cache",
       "scoped": "@imqueue/pg-cache",
-      "version": "5.1.17",
+      "version": "5.1.18",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-12-11",
+      "released": "2026-12-13",
       "firstRelease": "2020-03-18",
-      "releases": 76,
+      "releases": 77,
       "majors": [
         1,
         2,
@@ -101,12 +101,12 @@
     {
       "name": "tag-cache",
       "scoped": "@imqueue/tag-cache",
-      "version": "3.0.19",
+      "version": "3.0.20",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-12-11",
+      "released": "2026-12-13",
       "firstRelease": "2019-10-31",
-      "releases": 43,
+      "releases": 44,
       "majors": [
         1,
         2,
@@ -123,12 +123,12 @@
     {
       "name": "pg-sequelize",
       "scoped": "@imqueue/pg-sequelize",
-      "version": "4.2.15",
+      "version": "4.2.16",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-12-11",
+      "released": "2026-12-13",
       "firstRelease": "2026-08-01",
-      "releases": 16,
+      "releases": 17,
       "majors": [
         4
       ],
@@ -207,12 +207,12 @@
     {
       "name": "datadog",
       "scoped": "@imqueue/datadog",
-      "version": "3.2.12",
+      "version": "3.2.13",
       "license": "GPL-3.0-only",
       "node": null,
-      "released": "2026-12-11",
+      "released": "2026-12-13",
       "firstRelease": "2026-08-01",
-      "releases": 13,
+      "releases": 14,
       "majors": [
         3
       ],
@@ -335,12 +335,12 @@
     {
       "name": "job",
       "scoped": "@imqueue/job",
-      "version": "3.3.9",
+      "version": "3.3.10",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-12-11",
+      "released": "2026-12-13",
       "firstRelease": "2020-11-20",
-      "releases": 32,
+      "releases": 33,
       "majors": [
         1,
         2,
@@ -357,12 +357,12 @@
     {
       "name": "cli",
       "scoped": "@imqueue/cli",
-      "version": "5.2.15",
+      "version": "5.2.16",
       "license": "GPL-3.0-only",
       "node": ">=22.12.0",
-      "released": "2026-12-11",
+      "released": "2026-12-13",
       "firstRelease": "2018-06-15",
-      "releases": 108,
+      "releases": 109,
       "majors": [
         1,
         2,

@@ -7,19 +7,19 @@ import type { ApiVersions } from "./api-types.ts";
 
 export const API_VERSIONS: ApiVersions = {
   "core": { "latest": "3.13.0", "archives": ["2.0.26","1.15.0"] },
-  "rpc": { "latest": "3.14.2", "archives": ["2.1.0","1.17.1"] },
+  "rpc": { "latest": "3.14.3", "archives": ["2.1.0","1.17.1"] },
   "pg-pubsub": { "latest": "3.0.12", "archives": [] },
-  "pg-cache": { "latest": "5.1.17", "archives": [] },
-  "tag-cache": { "latest": "3.0.19", "archives": [] },
-  "pg-sequelize": { "latest": "4.2.15", "archives": [] },
+  "pg-cache": { "latest": "5.1.18", "archives": [] },
+  "tag-cache": { "latest": "3.0.20", "archives": [] },
+  "pg-sequelize": { "latest": "4.2.16", "archives": [] },
   "pg-prisma": { "latest": "3.3.0", "archives": [] },
   "async-logger": { "latest": "3.2.2", "archives": [] },
   "opentelemetry": { "latest": "4.2.0", "archives": [] },
-  "datadog": { "latest": "3.2.12", "archives": [] },
+  "datadog": { "latest": "3.2.13", "archives": [] },
   "graphql-dependency": { "latest": "3.1.4", "archives": [] },
   "type-graphql-dependency": { "latest": "3.0.6", "archives": [] },
   "net": { "latest": "3.0.6", "archives": [] },
   "http-protect": { "latest": "3.0.3", "archives": [] },
   "validation": { "latest": "1.2.1", "archives": [] },
-  "job": { "latest": "3.3.9", "archives": [] }
+  "job": { "latest": "3.3.10", "archives": [] }
 };
